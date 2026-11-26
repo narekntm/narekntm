@@ -1,4 +1,4 @@
-![Narek Ter-Martirosyan — I build tools that help teams build better.](assets/banner.svg)
+![Narek Ter-Martirosyan — I build tools that help teams build better.](assets/linkedin-banner.jpg)
 
 # Narek Ter-Martirosyan
 

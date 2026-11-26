@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Narek Ter-Martirosyan — Senior Software Engineer</title><desc id="desc">I build tools that help teams build better.</desc>
+<rect width="1200" height="300" fill="#101918"/><path d="M0 299.5H1200M62 51H1138" stroke="#34463b"/>
+<text x="62" y="37" fill="#b1bdb3" font-family="Consolas, Courier New, monospace" font-size="14" letter-spacing="2">NAREK TER-MARTIROSYAN  /  SENIOR SOFTWARE ENGINEER</text>
+<text x="62" y="128" fill="#eff2e8" font-family="Segoe UI, Arial, sans-serif" font-size="46">I build tools that help teams</text>
+<text x="62" y="187" fill="#c9eeaa" font-family="Georgia, serif" font-size="52" font-style="italic">build better.</text>
+<text x="62" y="250" fill="#b1bdb3" font-family="Consolas, Courier New, monospace" font-size="15" letter-spacing="1">AI SYSTEMS  ·  AGENTIC FRAMEWORKS  ·  DEVELOPER INFRASTRUCTURE</text>
+<g fill="none" stroke="#405b47" stroke-width="1.5"><path d="M1000 90L1085 132 1055 213 962 220 920 153 1000 90 1055 213M920 153L1085 132M962 220L1000 90"/><circle cx="1000" cy="90" r="5" fill="#c9eeaa"/><circle cx="1085" cy="132" r="4" fill="#101918"/><circle cx="1055" cy="213" r="4" fill="#101918"/><circle cx="962" cy="220" r="4" fill="#101918"/><circle cx="920" cy="153" r="4" fill="#101918"/></g>
+</svg>

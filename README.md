@@ -1,16 +1,23 @@
-## Hi there 👋
+![Narek Ter-Martirosyan — I build tools that help teams build better.](assets/banner.svg)
 
-<!--
-**narekntm/narekntm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Narek Ter-Martirosyan
 
-Here are some ideas to get you started:
+**Senior Software Engineer · AI systems, agentic frameworks & developer infrastructure**  
+Yerevan, Armenia
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build reusable systems that help engineering teams investigate, ship and operate software with confidence. My background spans 7+ years in software quality, automation, internal tooling and developer infrastructure. I bring that experience to AI-assisted engineering, with an emphasis on practical workflows and rigorous validation.
+
+## Selected work
+
+- **[Cross-repository dependency intelligence](https://portfolio.tazzat.org/#dependency-intelligence)** — Architected a platform that scans approximately 1,800 repositories daily and supplies dependency context to AI-assisted pull request reviews.
+- **[Agentic engineering workflows](https://portfolio.tazzat.org/#agentic-engineering)** — Built event-driven workflows for investigation, test implementation, validation and follow-up.
+- **[Dodd](https://portfolio.tazzat.org/#dodd)** — Built a modular AI workspace for project knowledge, tasks and persistent context across sessions.
+- **[AI plant health analysis](https://portfolio.tazzat.org/#plant-analysis)** — Built a TypeScript/NestJS service using multiple vision models, with structured validation and model evaluation.
+
+## What I work with
+
+**AI engineering:** MCP, agent skills and workflows, orchestration, model evaluation  
+**Development:** TypeScript, JavaScript, Node.js, NestJS, React, Next.js  
+**Infrastructure & quality:** Docker, Terraform, Ansible, CI/CD, Cypress, k6, observability
+
+[Portfolio](https://portfolio.tazzat.org/) · [Engineering CV](https://portfolio.tazzat.org/cvs/narek-engineering.html) · [LinkedIn](https://www.linkedin.com/in/narekntm/)

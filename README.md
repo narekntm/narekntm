@@ -1,24 +1,55 @@
-![Narek Ter-Martirosyan — I build tools that help teams build better.](assets/linkedin-banner.jpg)
+<a href="https://portfolio.tazzat.org/"><img src="assets/profile-banner.svg" alt="Narek Ter-Martirosyan. Build useful tools. Make the work better." width="100%"></a>
 
-# Narek Ter-Martirosyan
+I investigate complex systems and build tools that make engineering work easier.
 
-**Senior Software Engineer · AI systems, agentic frameworks & developer infrastructure**  
-Yerevan, Armenia
+My work includes AI-assisted investigation, cross-repository dependency analysis, reusable automation frameworks and application infrastructure. I use AI throughout development while owning the architecture, code review and validation.
 
-I build tools that help engineering teams investigate problems, automate repeated work and understand the systems they depend on. My background spans 7+ years in software quality, automation, internal tooling and developer infrastructure. I bring that experience to AI-assisted engineering, with an emphasis on practical workflows and rigorous validation.
+**Open to senior hands-on engineering roles.** Based in Yerevan, Armenia; remote opportunities welcome.
 
-## Selected work
+[Explore portfolio](https://portfolio.tazzat.org/) · [Download CV](https://portfolio.tazzat.org/cvs/narek-developer-productivity.pdf) · [LinkedIn](https://www.linkedin.com/in/narekntm/) · [Get in touch](mailto:narek.ntm+cv@gmail.com)
 
-- **[Cross-repository dependency intelligence](https://portfolio.tazzat.org/#dependency-intelligence)**: Architected a platform that scans approximately 1,800 repositories daily and supplies dependency context to AI-assisted pull request reviews.
-- **[Agentic engineering workflows](https://portfolio.tazzat.org/#agentic-engineering)**: Built a daily Jira-MCP workflow for ticket investigation and root-cause analysis, with a second agent using ticket-to-repository mappings to open fix PRs.
-- **[Dodd](https://portfolio.tazzat.org/#dodd)**: Built a modular AI workspace for project knowledge, tasks and persistent context across sessions.
-- **[AI plant health analysis](https://portfolio.tazzat.org/#plant-analysis)**: Built a TypeScript/NestJS service using multiple vision models, with structured validation and model evaluation.
+## Work you can explore
 
-## What I work with
+### Dodd: a workspace for how I work with AI
 
-**AI engineering:** MCP, agent skills and workflows, orchestration, model evaluation  
-**Development:** TypeScript, JavaScript, Node.js, NestJS, React, Next.js  
-**How I build:** architecture, AI-assisted implementation, code review and validation  
-**Infrastructure & quality:** Docker, Terraform, Ansible, CI/CD, Cypress, k6, observability
+<a href="https://github.com/narekntm/engineering-showcase/blob/main/case-studies/dodd.md"><img src="https://raw.githubusercontent.com/narekntm/engineering-showcase/main/assets/dodd-dashboard-demo.jpg" alt="Dodd dashboard with fictional tasks and mock running entries" width="100%"></a>
 
-[Portfolio](https://portfolio.tazzat.org/) · [Download CV](https://portfolio.tazzat.org/cvs/narek-developer-productivity.pdf) · [Read CV](https://portfolio.tazzat.org/cvs/narek-developer-productivity.html) · [LinkedIn](https://www.linkedin.com/in/narekntm/)
+I built a modular workspace for project knowledge, tasks, MCP tools and engineering operations. The architecture separates a reusable core, extension packs and workspace configuration.
+
+[Read the architecture and decisions](https://github.com/narekntm/engineering-showcase/blob/main/case-studies/dodd.md) · [See it in the portfolio](https://portfolio.tazzat.org/#dodd)
+
+### Cross-repository dependency intelligence
+
+<a href="https://github.com/narekntm/engineering-showcase/blob/main/case-studies/dependency-intelligence.md"><img src="https://raw.githubusercontent.com/narekntm/engineering-showcase/main/assets/dependencies.svg" alt="Source evidence connects through a dependency map and MCP to PR review" width="100%"></a>
+
+I built a platform scanning approximately **1,800 repositories daily**, connecting source evidence to AI-assisted PR impact analysis through MCP and GitHub Actions. I also built a Jira investigation workflow that hands root-cause analysis to an agent preparing a fix PR.
+
+[Read the case study](https://github.com/narekntm/engineering-showcase/blob/main/case-studies/dependency-intelligence.md) · [Run the separate synthetic demo](https://github.com/narekntm/dependency-mcp-server)
+
+### Plant-image analysis backend
+
+<a href="https://github.com/narekntm/engineering-showcase/blob/main/case-studies/plant-analysis.md"><img src="https://raw.githubusercontent.com/narekntm/engineering-showcase/main/assets/plant-analysis.svg" alt="Plant image processing through vision models and schema validation to a structured report" width="100%"></a>
+
+I built a TypeScript/NestJS backend for an agricultural SaaS application, integrating multiple vision models and returning structured plant-condition reports. Evaluation considered quality, validity, latency and cost.
+
+[Read the integration and evaluation decisions](https://github.com/narekntm/engineering-showcase/blob/main/case-studies/plant-analysis.md)
+
+**Application infrastructure:** I also design and maintain [Tazzat, my Proxmox lab](https://github.com/narekntm/engineering-showcase/blob/main/case-studies/tazzat.md), covering deployment automation, access, domains, logs and dashboards.
+
+## A working code sample
+
+**[dependency-mcp-server](https://github.com/narekntm/dependency-mcp-server)** is a small, independently written TypeScript/MCP demonstration. It traces fictional service dependencies, returns evidence paths and makes coverage limits explicit. It includes tests and a real stdio client/server check.
+
+The case studies describe private implementations using already-public material. The demo uses synthetic data and contains no employer source code.
+
+## How I work
+
+**Investigate → Design → Build → Verify**
+
+Understand the system, choose useful boundaries, build the workflow and test what could go wrong. First make it work, then make it work better.
+
+- **AI and tools:** MCP, agent skills, workflow orchestration, model evaluation
+- **Development:** TypeScript, JavaScript, Node.js, NestJS, React, Next.js
+- **Infrastructure:** Proxmox, Docker, Terraform, Ansible, CI/CD, monitoring and logging
+
+[More projects and my CV →](https://portfolio.tazzat.org/)

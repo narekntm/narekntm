@@ -8,6 +8,8 @@ My work includes AI-assisted investigation, cross-repository dependency analysis
 
 [Explore portfolio](https://portfolio.tazzat.org/) · [Download CV](https://portfolio.tazzat.org/cvs/narek-developer-productivity.pdf) · [LinkedIn](https://www.linkedin.com/in/narekntm/) · [Get in touch](mailto:narek.ntm+cv@gmail.com)
 
+**Start here:** [Engineering case studies](https://github.com/narekntm/engineering-showcase) · [Runnable TypeScript/MCP sample](https://github.com/narekntm/dependency-mcp-server)
+
 ## Work you can explore
 
 ### Dodd: a workspace for how I work with AI

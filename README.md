@@ -14,7 +14,7 @@ I build developer tools and AI systems that work from evidence in real codebases
 
 **[Tazzat](https://portfolio.tazzat.org/projects/tazzat/)**: a self-hosted delivery platform. Nothing in GitHub can deploy: the host pulls signed, approved releases and health-checks them.
 
-**[Paranoids](https://portfolio.tazzat.org/projects/paranoids/)**: a public site and content management system for an independent 3D creative studio.
+**[Paranoid's](https://portfolio.tazzat.org/projects/paranoids/)**: a public site and content management system for an independent 3D creative studio.
 
 **[Engineering systems](https://portfolio.tazzat.org/engineering/)**: an agentic ticket-to-PR workflow, AI plant-health analysis and a reusable AI engineering framework.
 

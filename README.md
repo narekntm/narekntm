@@ -1,57 +1,34 @@
-<a href="https://portfolio.tazzat.org/"><img src="assets/profile-banner.svg" alt="Narek Ter-Martirosyan. Build useful tools. Make the work better." width="100%"></a>
+<a href="https://portfolio.tazzat.org/"><img src="assets/profile-banner.png" alt="Narek Ter-Martirosyan, Senior Software Engineer in Yerevan. I build developer tools and AI systems that work from evidence in real codebases." width="100%"></a>
 
-I investigate complex systems and build tools that make engineering work easier.
+I build developer tools and AI systems that work from evidence in real codebases: what a change will break, what an agent already knows and what is safe to ship.
 
-My work includes AI-assisted investigation, cross-repository dependency analysis, reusable automation frameworks and application infrastructure. I use AI throughout development while owning the architecture, code review and validation.
+7+ years across software quality, automation, internal tooling and engineering infrastructure. **Open to senior hands-on engineering roles and technical collaboration.** Remote or Yerevan.
 
-**Open to senior hands-on engineering roles.** Based in Yerevan, Armenia; remote opportunities welcome.
+[Portfolio](https://portfolio.tazzat.org/) · [Download CV](https://portfolio.tazzat.org/cvs/narek-developer-productivity.pdf) · [LinkedIn](https://www.linkedin.com/in/narekntm/) · [Email](mailto:ntm@tazzat.org) · [Weekly changelog](https://portfolio.tazzat.org/changelog/)
 
-[Explore portfolio](https://portfolio.tazzat.org/) · [Download CV](https://portfolio.tazzat.org/cvs/narek-developer-productivity.pdf) · [LinkedIn](https://www.linkedin.com/in/narekntm/) · [Get in touch](mailto:narek.ntm+cv@gmail.com)
+## Selected work
 
-**Start here:** [Engineering case studies](https://github.com/narekntm/engineering-showcase) · [Runnable TypeScript/MCP sample](https://github.com/narekntm/dependency-mcp-server)
+**[Dōdd](https://portfolio.tazzat.org/projects/dodd/)**: an AI workspace for long-running engineering work. Coding agents share its knowledge, tasks and decisions, and nothing they propose applies until the owner approves it.
 
-## Work you can explore
+**[Dependency Intelligence](https://portfolio.tazzat.org/projects/dependency-intelligence/)**: cross-repository dependency evidence and pull request impact analysis, used by coding agents over MCP. About 1,800 repositories are rescanned nightly.
 
-### Dodd: a workspace for how I work with AI
+**[Tazzat](https://portfolio.tazzat.org/projects/tazzat/)**: a self-hosted delivery platform. Nothing in GitHub can deploy: the host pulls signed, approved releases and health-checks them.
 
-<a href="https://github.com/narekntm/engineering-showcase/blob/main/case-studies/dodd.md"><img src="https://raw.githubusercontent.com/narekntm/engineering-showcase/main/assets/dodd-dashboard-demo.jpg" alt="Dodd dashboard with fictional tasks and mock running entries" width="100%"></a>
+**[Paranoids](https://portfolio.tazzat.org/projects/paranoids/)**: a public site and content management system for an independent 3D creative studio.
 
-I built a modular workspace for project knowledge, tasks, MCP tools and engineering operations. The architecture separates a reusable core, extension packs and workspace configuration.
+**[Engineering systems](https://portfolio.tazzat.org/engineering/)**: an agentic ticket-to-PR workflow, AI plant-health analysis and a reusable AI engineering framework.
 
-[Read the architecture and decisions](https://github.com/narekntm/engineering-showcase/blob/main/case-studies/dodd.md) · [See it in the portfolio](https://portfolio.tazzat.org/#dodd)
+## Open source
 
-### Cross-repository dependency intelligence
-
-<a href="https://github.com/narekntm/engineering-showcase/blob/main/case-studies/dependency-intelligence.md"><img src="https://raw.githubusercontent.com/narekntm/engineering-showcase/main/assets/dependencies.svg" alt="Source evidence connects through a dependency map and MCP to PR review" width="100%"></a>
-
-I built a platform scanning approximately **1,800 repositories daily**, connecting source evidence to AI-assisted PR impact analysis through MCP and GitHub Actions. I also built a Jira investigation workflow that hands root-cause analysis to an agent preparing a fix PR.
-
-[Read the case study](https://github.com/narekntm/engineering-showcase/blob/main/case-studies/dependency-intelligence.md) · [Run the separate synthetic demo](https://github.com/narekntm/dependency-mcp-server)
-
-### Plant-image analysis backend
-
-<a href="https://github.com/narekntm/engineering-showcase/blob/main/case-studies/plant-analysis.md"><img src="https://raw.githubusercontent.com/narekntm/engineering-showcase/main/assets/plant-analysis.svg" alt="Plant image processing through vision models and schema validation to a structured report" width="100%"></a>
-
-I built a TypeScript/NestJS backend for an agricultural SaaS application, integrating multiple vision models and returning structured plant-condition reports. Evaluation considered quality, validity, latency and cost.
-
-[Read the integration and evaluation decisions](https://github.com/narekntm/engineering-showcase/blob/main/case-studies/plant-analysis.md)
-
-**Application infrastructure:** I also design and maintain [Tazzat, my Proxmox lab](https://github.com/narekntm/engineering-showcase/blob/main/case-studies/tazzat.md), covering deployment automation, access, domains, logs and dashboards.
-
-## A working code sample
-
-**[dependency-mcp-server](https://github.com/narekntm/dependency-mcp-server)** is a small, independently written TypeScript/MCP demonstration. It traces fictional service dependencies, returns evidence paths and makes coverage limits explicit. It includes tests and a real stdio client/server check.
-
-The case studies describe private implementations using already-public material. The demo uses synthetic data and contains no employer source code.
+- **[Chat Archive](https://github.com/tazzat-hub/chatgpt-export)** ([site](https://tazzat-hub.github.io/chatgpt-export/)): saves any ChatGPT chat as a folder, with an interactive `chat.html` that works offline, `chat.md` for coding agents, and every attached file.
+- **[Stitch Orchestrator](https://github.com/tazzat-hub/stitch-orchestrator)** ([site](https://tazzat-hub.github.io/stitch-orchestrator/)): a Chrome extension that prepares Google Stitch prompts with verified `@screen` references, plus an optional local MCP gateway for coding agents.
 
 ## How I work
 
-**Investigate → Design → Build → Verify**
-
-Understand the system, choose useful boundaries, build the workflow and test what could go wrong. First make it work, then make it work better.
+**Investigate → Design → Build → Verify.** Understand the system, choose useful boundaries, build the workflow and test what could go wrong.
 
 - **AI and tools:** MCP, agent skills, workflow orchestration, model evaluation
 - **Development:** TypeScript, JavaScript, Node.js, NestJS, React, Next.js
 - **Infrastructure:** Proxmox, Docker, Terraform, Ansible, CI/CD, monitoring and logging
 
-[More projects and my CV →](https://portfolio.tazzat.org/)
+[See everything on the portfolio →](https://portfolio.tazzat.org/)

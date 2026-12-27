@@ -8,7 +8,7 @@ I build developer tools and AI systems that work from evidence in real codebases
 
 ## Selected work
 
-**[Dōdd](https://portfolio.tazzat.org/projects/dodd/)**: an AI workspace for long-running engineering work. Coding agents share its knowledge, tasks and decisions, and nothing they propose applies until the owner approves it.
+**[Dōdd](https://portfolio.tazzat.org/projects/dodd/)**: an AI workspace for long-running engineering work. Coding agents share its knowledge, tasks and decisions. Lessons and rules apply only after the owner approves them. [dodd.zone](https://dodd.zone)
 
 **[Dependency Intelligence](https://portfolio.tazzat.org/projects/dependency-intelligence/)**: cross-repository dependency evidence and pull request impact analysis, used by coding agents over MCP. About 1,800 repositories are rescanned nightly.
 

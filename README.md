@@ -8,11 +8,11 @@ I build developer tools and AI systems that work from evidence in real codebases
 
 ## Selected work
 
-**[Dōdd](https://portfolio.tazzat.org/projects/dodd/)**: an AI workspace for long-running engineering work. Coding agents share its knowledge, tasks and decisions, and nothing they propose applies until the owner approves it.
+**[Dodd](https://portfolio.tazzat.org/projects/dodd/)**: an AI workspace for long-running engineering work. Coding agents share its knowledge, tasks and decisions. Lessons and rules apply only after the owner approves them. [dodd.zone](https://dodd.zone)
 
 **[Dependency Intelligence](https://portfolio.tazzat.org/projects/dependency-intelligence/)**: cross-repository dependency evidence and pull request impact analysis, used by coding agents over MCP. About 1,800 repositories are rescanned nightly.
 
-**[Tazzat](https://portfolio.tazzat.org/projects/tazzat/)**: a self-hosted delivery platform. Nothing in GitHub can deploy: the host pulls signed, approved releases and health-checks them.
+**[Home lab platform](https://portfolio.tazzat.org/projects/tazzat/)**: a self-hosted delivery platform. Nothing in GitHub can deploy: the host pulls signed, approved releases and health-checks them.
 
 **[Paranoid's](https://portfolio.tazzat.org/projects/paranoids/)**: a public site and content management system for an independent 3D creative studio.
 

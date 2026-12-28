@@ -12,7 +12,7 @@ I build developer tools and AI systems that work from evidence in real codebases
 
 **[Dependency Intelligence](https://portfolio.tazzat.org/projects/dependency-intelligence/)**: cross-repository dependency evidence and pull request impact analysis, used by coding agents over MCP. About 1,800 repositories are rescanned nightly.
 
-**[Tazzat](https://portfolio.tazzat.org/projects/tazzat/)**: a self-hosted delivery platform. Nothing in GitHub can deploy: the host pulls signed, approved releases and health-checks them.
+**[Home lab platform](https://portfolio.tazzat.org/projects/tazzat/)**: a self-hosted delivery platform. Nothing in GitHub can deploy: the host pulls signed, approved releases and health-checks them.
 
 **[Paranoid's](https://portfolio.tazzat.org/projects/paranoids/)**: a public site and content management system for an independent 3D creative studio.
 
